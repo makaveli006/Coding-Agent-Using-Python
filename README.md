@@ -7,6 +7,7 @@ A functional AI coding agent built from scratch using Python and Google's Gemini
 Build your own functional AI coding agent from the ground up using Python and the free Gemini Flash API. This project provides a deep understanding of how powerful AI tools work by guiding you through the creation of an agentic loop powered by tool calling.
 
 Your agent can:
+
 - 📂 **Read and analyze files** in your codebase
 - ✍️ **Write and modify code files** intelligently
 - 🔄 **Execute Python code** and get feedback
@@ -49,12 +50,14 @@ aiagent-gemini/
 ## 🔧 Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/yourusername/ai-coding-agent-gemini.git
    cd ai-coding-agent-gemini/aiagent-gemini
    ```
 
 2. **Install dependencies**
+
    ```bash
    pip install -r requirements.txt
    # or using uv
@@ -62,6 +65,7 @@ aiagent-gemini/
    ```
 
 3. **Set up environment variables**
+
    ```bash
    # Create .env file
    echo "GEMINI_API_KEY=your_gemini_api_key_here" > .env
@@ -75,16 +79,19 @@ aiagent-gemini/
 ## 🎮 Usage
 
 ### Basic Usage
+
 ```bash
 python main.py "List all Python files in the current directory"
 ```
 
 ### Verbose Mode
+
 ```bash
 python main.py "Create a simple calculator function" --verbose
 ```
 
 ### Example Prompts
+
 - `"Show me all the files in the calculator directory"`
 - `"Read the contents of main.py"`
 - `"Create a new Python file with a hello world function"`
@@ -95,12 +102,12 @@ python main.py "Create a simple calculator function" --verbose
 
 The agent comes with these built-in tools:
 
-| Tool | Description | Usage |
-|------|-------------|--------|
-| `get_files_info` | List files and directories | File system exploration |
-| `get_file_content` | Read file contents | Code analysis |
-| `write_file` | Create/modify files | Code generation |
-| `run_python` | Execute Python scripts | Testing and validation |
+| Tool               | Description                | Usage                   |
+| ------------------ | -------------------------- | ----------------------- |
+| `get_files_info`   | List files and directories | File system exploration |
+| `get_file_content` | Read file contents         | Code analysis           |
+| `write_file`       | Create/modify files        | Code generation         |
+| `run_python`       | Execute Python scripts     | Testing and validation  |
 
 ## 🎯 How It Works
 
@@ -140,6 +147,7 @@ $ python main.py "Create a simple Python calculator and test it"
 ## 📚 Learning Resources
 
 This project teaches you:
+
 - **Agentic AI Architecture**: How to build autonomous AI systems
 - **Tool Calling**: Structured function calling with LLMs
 - **API Integration**: Working with Google's Gemini API
@@ -157,6 +165,7 @@ Built as part of the "Guide to Agentic AI" tutorial series, demonstrating practi
 ## 🐛 Issues & Support
 
 Found a bug or need help? Please [open an issue](https://github.com/yourusername/ai-coding-agent-gemini/issues) with:
+
 - Your operating system
 - Python version
 - Error messages (if any)
